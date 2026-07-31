@@ -1,0 +1,14 @@
+# Default owner for repository changes
+* @rdctomsk
+
+# CI/CD and repository governance
+/.github/ @rdctomsk
+
+# Backend application and tests
+/app/ @rdctomsk
+/tests/ @rdctomsk
+
+# Database and deployment configuration
+/alembic/ @rdctomsk
+/docker-compose*.yml @rdctomsk
+/Dockerfile* @rdctomsk
